@@ -1,0 +1,1094 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Madhurya Dhaam | ISKCON Centre | Vasant Kunj, New Delhi</title>
+  <meta name="description" content="Madhurya Dhaam – An ISKCON affiliated spiritual centre in Vasant Kunj Sector E-2, New Delhi. Join daily programmes, kirtan, bhajan and devotional service to Sri Krishna.">
+  <meta name="keywords" content="ISKCON Vasant Kunj, Hare Krishna temple Delhi, Madhurya Dhaam, Krishna Consciousness, Radha Krishna, bhajan kirtan Delhi, spiritual centre Vasant Kunj, ISKCON Delhi">
+  <meta name="author" content="Madhurya Dhaam">
+  <meta name="robots" content="index, follow">
+  <meta name="geo.region" content="IN-DL">
+  <meta name="geo.placename" content="Vasant Kunj, New Delhi">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Madhurya Dhaam | ISKCON Vasant Kunj, Delhi">
+  <meta property="og:description" content="Experience the sweetness of devotion to Sri Sri Radha-Krishna at Madhurya Dhaam, an ISKCON-affiliated centre in Vasant Kunj, New Delhi.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://madhuryadhaam.org">
+  <meta property="og:site_name" content="Madhurya Dhaam">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Madhurya Dhaam | ISKCON Vasant Kunj">
+  <meta name="twitter:description" content="Daily programmes, kirtan, bhajan and seva at Madhurya Dhaam — ISKCON Vasant Kunj, New Delhi.">
+  <link rel="canonical" href="https://madhuryadhaam.org">
+
+  <!-- ① Lotus Favicon (inline SVG) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='30' fill='%230A2E1F'/><g fill='%23C9A84C'><ellipse cx='32' cy='20' rx='5' ry='10' transform='rotate(0 32 32)'/><ellipse cx='32' cy='20' rx='5' ry='10' transform='rotate(45 32 32)'/><ellipse cx='32' cy='20' rx='5' ry='10' transform='rotate(90 32 32)'/><ellipse cx='32' cy='20' rx='5' ry='10' transform='rotate(135 32 32)'/><ellipse cx='32' cy='20' rx='5' ry='10' transform='rotate(180 32 32)'/><ellipse cx='32' cy='20' rx='5' ry='10' transform='rotate(225 32 32)'/><ellipse cx='32' cy='20' rx='5' ry='10' transform='rotate(270 32 32)'/><ellipse cx='32' cy='20' rx='5' ry='10' transform='rotate(315 32 32)'/></g><circle cx='32' cy='32' r='7' fill='%23C9A84C'/></svg>">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ReligiousOrganization",
+    "name": "Madhurya Dhaam",
+    "alternateName": "ISKCON Vasant Kunj",
+    "description": "An ISKCON affiliated centre for Krishna Consciousness in Vasant Kunj, New Delhi",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Sector E-2",
+      "addressLocality": "Vasant Kunj",
+      "addressRegion": "New Delhi",
+      "postalCode": "110070",
+      "addressCountry": "IN"
+    },
+    "openingHours": "Mo-Su 04:30-21:00",
+    "url": "https://madhuryadhaam.org",
+    "memberOf": {
+      "@type": "Organization",
+      "name": "International Society for Krishna Consciousness",
+      "alternateName": "ISKCON"
+    }
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --deep:    #09291E;
+      --forest:  #0F3D2A;
+      --peacock: #1A7050;
+      --teal:    #00A878;
+      --azure:   #0C6E9A;
+      --gold:    #C9A84C;
+      --saffron: #D97B3A;
+      --cream:   #FFF3DC;
+      --faint:   rgba(255,243,220,0.55);
+      --line:    rgba(0,168,120,0.18);
+    }
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'EB Garamond', serif;
+      background: var(--deep);
+      color: var(--cream);
+      overflow-x: hidden;
+    }
+
+    /* ① SCROLL PROGRESS BAR */
+    #progress-bar {
+      position: fixed; top: 0; left: 0; z-index: 999;
+      height: 3px; width: 0%;
+      background: linear-gradient(to right, var(--gold), var(--teal), var(--saffron));
+      transition: width 0.1s linear;
+      pointer-events: none;
+    }
+
+    /* TICKER */
+    .ticker-wrap {
+      height: 36px; background: var(--gold);
+      overflow: hidden; display: flex; align-items: center;
+      position: relative; z-index: 101;
+    }
+    .ticker-track {
+      display: flex; animation: ticker 40s linear infinite; white-space: nowrap;
+    }
+    .ticker-track span {
+      font-family: 'Cinzel', serif; font-size: 12px; font-weight: 700;
+      letter-spacing: 5px; color: var(--deep);
+      padding: 0 32px; text-transform: uppercase; flex-shrink: 0;
+    }
+    .ticker-track .dot { color: var(--peacock); padding: 0 8px; letter-spacing: 0; }
+    @keyframes ticker {
+      from { transform: translateX(0); }
+      to   { transform: translateX(-50%); }
+    }
+
+    /* HEADER */
+    #hdr {
+      position: fixed; left: 0; right: 0; top: 36px; z-index: 100;
+      padding: 14px 48px;
+      display: flex; align-items: center; justify-content: space-between;
+      background: rgba(9,41,30,0.82); backdrop-filter: blur(24px);
+      border-bottom: 1px solid rgba(201,168,76,0.25);
+      transition: top 0.3s, padding 0.3s;
+    }
+    #hdr.scrolled { top: 0; padding: 10px 48px; }
+    .logo-wrap { display: flex; flex-direction: column; gap: 2px; }
+    .logo-name {
+      font-family: 'Cinzel', serif; font-size: 21px; font-weight: 700;
+      color: var(--gold); letter-spacing: 2px; line-height: 1;
+    }
+    .logo-sub { font-size: 10px; letter-spacing: 4px; color: var(--teal); text-transform: uppercase; }
+    nav { display: flex; gap: 30px; align-items: center; }
+    nav a {
+      font-family: 'Cinzel', serif; font-size: 11px; letter-spacing: 2px;
+      text-transform: uppercase; text-decoration: none;
+      color: rgba(255,243,220,0.8); transition: color 0.25s;
+    }
+    nav a:hover { color: var(--gold); }
+    .btn-nav {
+      background: var(--gold); color: var(--deep) !important;
+      padding: 8px 20px; border-radius: 2px; font-weight: 700 !important;
+    }
+    .btn-nav:hover { background: var(--saffron) !important; }
+    .hamburger { display: none; background: none; border: none; cursor: pointer; color: var(--cream); font-size: 22px; }
+    @media (max-width: 900px) { .hamburger { display: block; } nav { display: none; } }
+
+    /* ─── HERO ─── */
+    #hero {
+      min-height: 100vh;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      position: relative; overflow: hidden;
+      padding: 130px 40px 90px;
+    }
+
+    /* Gradient base */
+    .hero-bg {
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse 70% 60% at 80% 20%, rgba(0,164,120,0.12) 0%, transparent 55%),
+        radial-gradient(ellipse 60% 70% at 15% 80%, rgba(12,110,154,0.10) 0%, transparent 55%),
+        linear-gradient(155deg, #0A2E1F 0%, #071C13 60%, #050F0A 100%);
+    }
+
+    /* ② YANTRA geometry background */
+    .yantra-bg {
+      position: absolute; inset: 0;
+      display: flex; align-items: center; justify-content: center;
+      pointer-events: none;
+    }
+    .yantra-bg svg {
+      width: min(720px, 90vw);
+      height: min(720px, 90vw);
+      opacity: 0.042;
+    }
+
+    /* Peacock feather — right side */
+    .pf-bg {
+      position: absolute; right: -60px; top: 50%;
+      transform: translateY(-55%);
+      width: min(460px, 42vw);
+      opacity: 0.11; pointer-events: none;
+    }
+
+    .hero-inner {
+      position: relative; z-index: 2;
+      text-align: center; max-width: 860px;
+    }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 10px;
+      border: 1px solid rgba(201,168,76,0.45); padding: 7px 20px;
+      font-family: 'Cinzel', serif; font-size: 10px; letter-spacing: 4px;
+      color: var(--gold); text-transform: uppercase;
+      border-radius: 2px; margin-bottom: 32px;
+      animation: fadeUp 0.9s 0.1s both ease;
+    }
+    .hero-title {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(52px, 9vw, 108px);
+      font-weight: 900; line-height: 0.9; color: #fff;
+      text-shadow: 0 0 80px rgba(201,168,76,0.22);
+      margin-bottom: 10px;
+      animation: fadeUp 0.9s 0.25s both ease;
+    }
+    .hero-title em { color: var(--gold); font-style: normal; }
+    .hero-deva {
+      font-size: clamp(18px, 3vw, 30px); color: var(--teal);
+      font-family: 'Cinzel', serif; letter-spacing: 8px;
+      margin-bottom: 16px; animation: fadeUp 0.9s 0.4s both ease;
+    }
+    .hero-loc {
+      font-size: 14px; letter-spacing: 3px;
+      color: rgba(255,243,220,0.55);
+      margin-bottom: 36px; animation: fadeUp 0.9s 0.55s both ease;
+    }
+    .hero-mantra {
+      font-style: italic; font-size: clamp(14px, 1.8vw, 19px);
+      color: rgba(201,168,76,0.85); line-height: 2.1;
+      margin-bottom: 44px; animation: fadeUp 0.9s 0.7s both ease;
+    }
+    .hero-btns {
+      display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;
+      margin-bottom: 48px; animation: fadeUp 0.9s 0.85s both ease;
+    }
+    .btn-gold {
+      background: var(--gold); color: var(--deep);
+      padding: 14px 38px; font-family: 'Cinzel', serif; font-size: 12px;
+      font-weight: 700; letter-spacing: 2px; text-transform: uppercase;
+      text-decoration: none; border-radius: 2px; border: none; cursor: pointer;
+      transition: all 0.3s;
+    }
+    .btn-gold:hover { background: var(--saffron); transform: translateY(-3px); box-shadow: 0 10px 32px rgba(201,168,76,0.28); }
+    .btn-ghost {
+      background: transparent; color: var(--cream);
+      padding: 14px 38px; font-family: 'Cinzel', serif; font-size: 12px;
+      font-weight: 600; letter-spacing: 2px; text-transform: uppercase;
+      text-decoration: none; border-radius: 2px;
+      border: 1px solid rgba(255,243,220,0.35); cursor: pointer;
+      transition: all 0.3s;
+    }
+    .btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
+
+    /* ③ JANMASHTAMI COUNTDOWN */
+    .countdown-wrap {
+      animation: fadeUp 0.9s 1s both ease;
+      border: 1px solid rgba(0,168,120,0.25);
+      border-radius: 4px; padding: 20px 36px;
+      display: inline-flex; flex-direction: column; align-items: center;
+      gap: 8px;
+      background: rgba(0,0,0,0.28); backdrop-filter: blur(12px);
+    }
+    .cd-label {
+      font-family: 'Cinzel', serif; font-size: 10px;
+      letter-spacing: 5px; color: var(--teal); text-transform: uppercase;
+    }
+    .cd-units {
+      display: flex; gap: 24px; align-items: flex-end;
+    }
+    .cd-unit { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+    .cd-num {
+      font-family: 'Cinzel', serif; font-size: clamp(28px, 4vw, 42px);
+      font-weight: 700; color: var(--gold); line-height: 1;
+      min-width: 54px; text-align: center;
+    }
+    .cd-name {
+      font-family: 'Cinzel', serif; font-size: 9px;
+      letter-spacing: 3px; color: rgba(255,243,220,0.45);
+      text-transform: uppercase;
+    }
+    .cd-sep {
+      font-family: 'Cinzel', serif; font-size: 28px;
+      color: rgba(0,168,120,0.4); padding-bottom: 10px;
+    }
+    .cd-event {
+      font-style: italic; font-size: 14px;
+      color: rgba(255,243,220,0.5);
+    }
+
+    /* Flowing mantra strip */
+    .flow-strip {
+      position: absolute; bottom: 0; left: 0; right: 0;
+      overflow: hidden; padding: 10px 0;
+      background: linear-gradient(to right, transparent, rgba(0,168,120,0.06), transparent);
+    }
+    .flow-track {
+      display: flex; animation: ticker 28s linear infinite; white-space: nowrap;
+    }
+    .flow-track span {
+      font-family: 'Cinzel', serif; font-size: 12px; letter-spacing: 7px;
+      color: rgba(0,196,154,0.28); text-transform: uppercase;
+      padding: 0 28px; flex-shrink: 0;
+    }
+
+    @keyframes fadeUp {
+      from { opacity:0; transform: translateY(22px); }
+      to   { opacity:1; transform: translateY(0); }
+    }
+
+    /* ─── SECTIONS ─── */
+    .sec-wrap { }
+    .sec-wrap.alt { background: #060F09; }
+    section { max-width: 1160px; margin: 0 auto; padding: 88px 40px; }
+    .sec-eyebrow {
+      font-family: 'Cinzel', serif; font-size: 10px; letter-spacing: 5px;
+      color: var(--teal); text-transform: uppercase; margin-bottom: 10px;
+    }
+    .sec-title {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(28px, 4vw, 50px);
+      font-weight: 700; color: var(--cream); line-height: 1.15; margin-bottom: 14px;
+    }
+    .sec-title em { color: var(--gold); font-style: normal; }
+    .sec-rule {
+      width: 56px; height: 2px;
+      background: linear-gradient(to right, var(--gold), var(--teal));
+      margin-bottom: 52px;
+    }
+
+    /* ④ SCROLL-REVEAL */
+    .reveal {
+      opacity: 0; transform: translateY(28px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* ─── DAILY PROGRAMMES ─── */
+    .prog-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 20px; }
+    .prog-card {
+      background: rgba(26,112,80,0.07); border: 1px solid var(--line);
+      border-radius: 3px; padding: 26px 26px 26px 30px;
+      position: relative; overflow: hidden; transition: all 0.35s;
+    }
+    .prog-card::before {
+      content: ''; position: absolute; top: 0; left: 0;
+      width: 3px; height: 100%;
+      background: linear-gradient(to bottom, var(--gold), var(--teal));
+    }
+    .prog-card:hover {
+      border-color: rgba(201,168,76,0.4);
+      background: rgba(26,112,80,0.14);
+      transform: translateY(-6px);
+      box-shadow: 0 16px 40px rgba(0,0,0,0.3);
+    }
+    .prog-time { font-family: 'Cinzel', serif; font-size: 12px; letter-spacing: 3px; color: var(--gold); margin-bottom: 7px; }
+    .prog-name { font-family: 'Cinzel', serif; font-size: 18px; color: var(--cream); margin-bottom: 6px; }
+    .prog-desc { font-size: 14px; line-height: 1.65; color: var(--faint); }
+
+    /* ─── SCHEDULE ─── */
+    .tabs { display: flex; border-bottom: 1px solid var(--line); margin-bottom: 28px; }
+    .tab {
+      font-family: 'Cinzel', serif; font-size: 11px; letter-spacing: 2px;
+      text-transform: uppercase; padding: 12px 26px; cursor: pointer;
+      color: rgba(255,243,220,0.4);
+      border-bottom: 2px solid transparent; margin-bottom: -1px; transition: all 0.25s;
+    }
+    .tab.on { color: var(--gold); border-bottom-color: var(--gold); }
+    .tab:hover { color: var(--cream); }
+    .sched { width: 100%; border-collapse: collapse; }
+    .sched th {
+      font-family: 'Cinzel', serif; font-size: 11px; letter-spacing: 2px;
+      color: var(--teal); text-transform: uppercase;
+      padding: 11px 16px; text-align: left; border-bottom: 1px solid var(--line);
+    }
+    .sched td {
+      padding: 13px 16px; font-size: 15px; color: var(--cream);
+      border-bottom: 1px solid rgba(0,168,120,0.07);
+    }
+    .sched tr:hover td { background: rgba(26,112,80,0.08); }
+    .pill { display: inline-block; font-size: 10px; font-family: 'Cinzel', serif; letter-spacing: 1px; padding: 3px 11px; border-radius: 20px; }
+    .pill-g { background: rgba(201,168,76,0.14); color: var(--gold); }
+    .pill-t { background: rgba(0,168,120,0.14); color: var(--teal); }
+    .pill-s { background: rgba(217,123,58,0.14); color: var(--saffron); }
+
+    /* ─── ANNOUNCEMENTS ─── */
+    .ann-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 20px; }
+    .ann-card {
+      border: 1px solid var(--line); border-radius: 3px; padding: 28px; transition: all 0.3s;
+    }
+    .ann-card:hover { border-color: rgba(201,168,76,0.38); background: rgba(201,168,76,0.03); }
+    .ann-tag { font-family: 'Cinzel', serif; font-size: 10px; letter-spacing: 3px; color: var(--saffron); text-transform: uppercase; margin-bottom: 10px; }
+    .ann-title { font-family: 'Cinzel', serif; font-size: 17px; color: var(--cream); margin-bottom: 10px; }
+    .ann-body { font-size: 14.5px; line-height: 1.75; color: var(--faint); }
+
+    /* ─── MEDIA ─── */
+    .media-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .m-card {
+      background: rgba(26,112,80,0.08); border: 1px solid var(--line);
+      border-radius: 3px; display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      padding: 36px 20px; cursor: pointer; transition: all 0.3s; aspect-ratio: 4/3;
+    }
+    .m-card:hover { border-color: var(--gold); background: rgba(26,112,80,0.16); transform: scale(1.025); }
+    .m-card.feat { grid-column: span 2; grid-row: span 2; aspect-ratio: auto; padding: 60px; }
+    .m-icon { font-size: 38px; margin-bottom: 12px; }
+    .m-label { font-family: 'Cinzel', serif; font-size: 12px; letter-spacing: 2px; color: var(--teal); text-transform: uppercase; }
+    .m-sub { font-size: 12px; color: var(--faint); margin-top: 6px; text-align: center; }
+
+    /* ─── DONATE ─── */
+    .donate-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
+    .d-quote { font-style: italic; font-size: 17px; line-height: 1.9; color: var(--faint); border-left: 2px solid var(--gold); padding-left: 20px; margin-bottom: 10px; }
+    .d-ref { font-family: 'Cinzel', serif; font-size: 11px; letter-spacing: 2px; color: var(--gold); padding-left: 20px; margin-bottom: 36px; }
+    .d-ways { display: flex; flex-direction: column; gap: 14px; }
+    .d-way {
+      display: flex; align-items: center; gap: 16px;
+      border: 1px solid var(--line); border-radius: 3px;
+      padding: 18px 20px; transition: all 0.3s; cursor: pointer;
+    }
+    .d-way:hover { border-color: var(--gold); background: rgba(201,168,76,0.04); transform: translateX(4px); }
+    .d-icon { font-size: 26px; width: 44px; text-align: center; flex-shrink: 0; }
+    .d-way-title { font-family: 'Cinzel', serif; font-size: 15px; color: var(--cream); margin-bottom: 3px; }
+    .d-way-desc { font-size: 13px; color: rgba(255,243,220,0.5); }
+    .contact-form { background: rgba(26,112,80,0.07); border: 1px solid var(--line); border-radius: 3px; padding: 36px; }
+    .cf-title { font-family: 'Cinzel', serif; font-size: 22px; color: var(--gold); margin-bottom: 28px; }
+    .fg { margin-bottom: 16px; }
+    .fg label { display: block; font-family: 'Cinzel', serif; font-size: 10px; letter-spacing: 3px; color: var(--teal); text-transform: uppercase; margin-bottom: 6px; }
+    .fg input, .fg select, .fg textarea {
+      width: 100%; padding: 11px 14px;
+      background: rgba(255,243,220,0.04); border: 1px solid rgba(0,168,120,0.28);
+      border-radius: 2px; color: var(--cream); font-family: 'EB Garamond', serif;
+      font-size: 15px; transition: border-color 0.25s; resize: none;
+    }
+    .fg input:focus, .fg select:focus, .fg textarea:focus { outline: none; border-color: var(--gold); }
+    .fg select option { background: var(--forest); }
+
+    /* ─── FOOTER ─── */
+    footer { background: #040C07; border-top: 1px solid rgba(0,168,120,0.12); padding: 64px 40px 28px; }
+    .ft-inner { max-width: 1160px; margin: 0 auto; }
+    .ft-grid { display: grid; grid-template-columns: 2.2fr 1fr 1fr 1fr; gap: 48px; margin-bottom: 52px; }
+    .ft-brand p { font-size: 14px; line-height: 1.85; color: rgba(255,243,220,0.45); margin-top: 16px; }
+    .ft-col h4 { font-family: 'Cinzel', serif; font-size: 10px; letter-spacing: 4px; color: var(--teal); text-transform: uppercase; margin-bottom: 18px; }
+    .ft-col a { display: block; text-decoration: none; font-size: 14px; color: rgba(255,243,220,0.5); margin-bottom: 9px; transition: color 0.25s; }
+    .ft-col a:hover { color: var(--gold); }
+    .socials { display: flex; gap: 10px; margin-top: 18px; flex-wrap: wrap; }
+    .s-link {
+      width: 36px; height: 36px; border: 1px solid rgba(0,168,120,0.3); border-radius: 2px;
+      display: flex; align-items: center; justify-content: center;
+      text-decoration: none; color: var(--teal); font-size: 15px; transition: all 0.25s;
+    }
+    .s-link:hover { border-color: var(--gold); color: var(--gold); background: rgba(201,168,76,0.07); }
+    .ft-bottom { border-top: 1px solid rgba(0,168,120,0.1); padding-top: 22px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+    .ft-bottom p { font-size: 12px; color: rgba(255,243,220,0.28); }
+    .ft-mantra { font-family: 'Cinzel', serif; font-size: 11px; letter-spacing: 5px; color: rgba(201,168,76,0.35); }
+
+    /* ─── MUSIC PLAYER ─── */
+    .music-wrap { position: fixed; bottom: 24px; right: 24px; z-index: 200; display: flex; align-items: center; gap: 10px; }
+    .music-info {
+      background: rgba(9,41,30,0.92); backdrop-filter: blur(24px);
+      border: 1px solid rgba(201,168,76,0.3); border-radius: 3px; padding: 8px 14px;
+      opacity: 0; transform: translateX(8px); transition: all 0.3s; pointer-events: none;
+    }
+    .music-wrap:hover .music-info { opacity: 1; transform: translateX(0); }
+    .m-track { font-family: 'Cinzel', serif; font-size: 11px; letter-spacing: 2px; color: var(--gold); }
+    .m-artist { font-size: 11px; color: rgba(255,243,220,0.45); margin-top: 2px; }
+    .music-btn {
+      width: 46px; height: 46px; border-radius: 50%;
+      background: var(--gold); border: none; cursor: pointer;
+      font-size: 18px; display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 20px rgba(201,168,76,0.38); transition: all 0.3s;
+    }
+    .music-btn:hover { transform: scale(1.1); background: var(--saffron); box-shadow: 0 6px 28px rgba(201,168,76,0.5); }
+
+    /* ─── WHATSAPP BUTTON ─── */
+    .wa-btn {
+      position: fixed; bottom: 24px; left: 24px; z-index: 200;
+      width: 50px; height: 50px; border-radius: 50%;
+      background: #25D366; border: none; cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+      transition: all 0.3s; text-decoration: none;
+    }
+    .wa-btn:hover { transform: scale(1.12); box-shadow: 0 8px 32px rgba(37,211,102,0.55); }
+    .wa-btn svg { width: 26px; height: 26px; }
+    .wa-tooltip {
+      position: fixed; bottom: 80px; left: 24px; z-index: 200;
+      background: rgba(9,41,30,0.92); backdrop-filter: blur(20px);
+      border: 1px solid rgba(37,211,102,0.3); border-radius: 3px;
+      padding: 8px 14px; font-family: 'Cinzel', serif;
+      font-size: 10px; letter-spacing: 2px; color: #25D366;
+      text-transform: uppercase; white-space: nowrap;
+      opacity: 0; transform: translateY(6px);
+      transition: all 0.3s; pointer-events: none;
+    }
+    .wa-btn:hover + .wa-tooltip { opacity: 1; transform: translateY(0); }
+
+    /* ─── ANNOUNCEMENT MODAL ─── */
+    #modal-overlay {
+      position: fixed; inset: 0; z-index: 500;
+      background: rgba(5,12,8,0.85); backdrop-filter: blur(8px);
+      display: flex; align-items: center; justify-content: center;
+      padding: 20px;
+      animation: modalIn 0.4s ease both;
+    }
+    #modal-overlay.hidden { display: none; }
+    @keyframes modalIn {
+      from { opacity: 0; }
+      to   { opacity: 1; }
+    }
+    .modal-box {
+      background: var(--forest);
+      border: 1px solid rgba(201,168,76,0.35);
+      border-radius: 4px; max-width: 540px; width: 100%;
+      position: relative; overflow: hidden;
+      animation: modalSlide 0.45s ease both;
+    }
+    @keyframes modalSlide {
+      from { transform: translateY(30px); opacity: 0; }
+      to   { transform: translateY(0); opacity: 1; }
+    }
+    .modal-top {
+      height: 4px;
+      background: linear-gradient(to right, var(--gold), var(--teal), var(--saffron));
+    }
+    .modal-body { padding: 40px 40px 36px; }
+    .modal-eyebrow { font-family: 'Cinzel', serif; font-size: 10px; letter-spacing: 5px; color: var(--teal); text-transform: uppercase; margin-bottom: 12px; }
+    .modal-title { font-family: 'Cinzel', serif; font-size: 26px; color: var(--gold); margin-bottom: 16px; line-height: 1.25; }
+    .modal-text { font-size: 16px; line-height: 1.8; color: var(--faint); margin-bottom: 28px; }
+    .modal-btns { display: flex; gap: 12px; flex-wrap: wrap; }
+    .modal-close {
+      position: absolute; top: 16px; right: 16px;
+      background: rgba(255,255,255,0.06); border: none; cursor: pointer;
+      color: rgba(255,243,220,0.5); font-size: 18px;
+      width: 30px; height: 30px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      transition: all 0.2s;
+    }
+    .modal-close:hover { color: var(--cream); background: rgba(255,255,255,0.12); }
+    .modal-ornament {
+      text-align: center; font-family: 'Cinzel', serif;
+      font-size: 11px; letter-spacing: 5px;
+      color: rgba(201,168,76,0.3); padding: 16px 0 4px;
+    }
+
+    /* ORNAMENT DIVIDER */
+    .ornament {
+      text-align: center; padding: 16px 0;
+      font-family: 'Cinzel', serif; font-size: 13px; letter-spacing: 8px;
+      color: rgba(0,168,120,0.3);
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 900px) {
+      #hdr { padding: 14px 20px; }
+      section { padding: 64px 20px; }
+      .donate-wrap { grid-template-columns: 1fr; gap: 40px; }
+      .ft-grid { grid-template-columns: 1fr 1fr; }
+      .media-grid { grid-template-columns: 1fr 1fr; }
+      .m-card.feat { grid-column: span 1; grid-row: span 1; }
+      .pf-bg { opacity: 0.06; width: 200px; }
+      .cd-units { gap: 14px; }
+    }
+    @media (max-width: 580px) {
+      .hero-title { font-size: 52px; }
+      .prog-grid { grid-template-columns: 1fr; }
+      .ann-grid { grid-template-columns: 1fr; }
+      .media-grid { grid-template-columns: 1fr; }
+      .ft-grid { grid-template-columns: 1fr; }
+      .ft-bottom { flex-direction: column; text-align: center; }
+      .cd-num { font-size: 28px; min-width: 40px; }
+      .countdown-wrap { padding: 16px 20px; }
+      .modal-body { padding: 28px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ① PROGRESS BAR -->
+<div id="progress-bar"></div>
+
+<!-- ═══ ANNOUNCEMENT MODAL ═══ -->
+<div id="modal-overlay">
+  <div class="modal-box">
+    <div class="modal-top"></div>
+    <div class="modal-body">
+      <button class="modal-close" onclick="closeModal()" aria-label="Close">✕</button>
+      <div class="modal-eyebrow">🌸 Upcoming Celebration</div>
+      <div class="modal-title">Janmashtami Grand Celebrations 2026</div>
+      <div class="modal-text">
+        Sri Krishna's divine appearance day is approaching. Join us for an all-night celebration with 108-lamp Maha Aarti, ecstatic kirtan, cultural performances, and mahaprasadam for all devotees and guests.
+        <br><br>
+        <strong style="color:var(--gold); font-family:'Cinzel',serif; font-size:13px; letter-spacing:1px;">📅 August 2026 &nbsp;·&nbsp; 📍 Vasant Kunj Sector E-2</strong>
+      </div>
+      <div class="modal-btns">
+        <a href="#donate" class="btn-gold" onclick="closeModal()">Register &amp; Sponsor Seva</a>
+        <button class="btn-ghost" onclick="closeModal()">Explore the Centre</button>
+      </div>
+      <div class="modal-ornament">Hare Krishna · Hare Rama</div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ TICKER ═══ -->
+<div class="ticker-wrap" role="marquee" aria-label="Maha Mantra">
+  <div class="ticker-track">
+    <span>Hare Krishna</span><span class="dot">✦</span>
+    <span>Hare Krishna</span><span class="dot">✦</span>
+    <span>Krishna Krishna</span><span class="dot">✦</span>
+    <span>Hare Hare</span><span class="dot">🪷</span>
+    <span>Hare Rama</span><span class="dot">✦</span>
+    <span>Hare Rama</span><span class="dot">✦</span>
+    <span>Rama Rama</span><span class="dot">✦</span>
+    <span>Hare Hare</span><span class="dot">🪷</span>
+    <span>Hare Krishna</span><span class="dot">✦</span>
+    <span>Hare Krishna</span><span class="dot">✦</span>
+    <span>Krishna Krishna</span><span class="dot">✦</span>
+    <span>Hare Hare</span><span class="dot">🪷</span>
+    <span>Hare Rama</span><span class="dot">✦</span>
+    <span>Hare Rama</span><span class="dot">✦</span>
+    <span>Rama Rama</span><span class="dot">✦</span>
+    <span>Hare Hare</span><span class="dot">🪷</span>
+  </div>
+</div>
+
+<!-- ═══ HEADER ═══ -->
+<header id="hdr">
+  <div class="logo-wrap">
+    <div class="logo-name">Madhurya Dhaam</div>
+    <div class="logo-sub">ISKCON · Vasant Kunj, New Delhi</div>
+  </div>
+  <nav id="nav">
+    <a href="#programmes">Programmes</a>
+    <a href="#schedule">Schedule</a>
+    <a href="#announcements">Updates</a>
+    <a href="#media">Media</a>
+    <a href="#donate" class="btn-nav">Donate &amp; Serve</a>
+  </nav>
+  <button class="hamburger" onclick="toggleNav()" aria-label="Menu">☰</button>
+</header>
+
+<!-- ═══ HERO ═══ -->
+<section id="hero">
+  <div class="hero-bg"></div>
+
+  <!-- ② YANTRA GEOMETRY BACKGROUND -->
+  <div class="yantra-bg" aria-hidden="true">
+    <svg viewBox="0 0 700 700" xmlns="http://www.w3.org/2000/svg">
+      <g fill="none" stroke="#00A878" stroke-width="0.8">
+        <!-- Outer square border (Bhupura) -->
+        <rect x="30" y="30" width="640" height="640" stroke-width="1.2"/>
+        <rect x="50" y="50" width="600" height="600" stroke-width="0.6"/>
+        <!-- T-gate top -->
+        <path d="M240,30 L240,80 L460,80 L460,30" stroke-width="1"/>
+        <!-- T-gate bottom -->
+        <path d="M240,670 L240,620 L460,620 L460,670" stroke-width="1"/>
+        <!-- T-gate left -->
+        <path d="M30,240 L80,240 L80,460 L30,460" stroke-width="1"/>
+        <!-- T-gate right -->
+        <path d="M670,240 L620,240 L620,460 L670,460" stroke-width="1"/>
+
+        <!-- 16-petal lotus ring outline -->
+        <circle cx="350" cy="350" r="240" stroke-width="0.5" stroke-dasharray="4 4"/>
+        <circle cx="350" cy="350" r="215" stroke-width="0.7"/>
+
+        <!-- 8-petal lotus ring -->
+        <circle cx="350" cy="350" r="165" stroke-width="0.7"/>
+        <circle cx="350" cy="350" r="145" stroke-width="0.5" stroke-dasharray="3 3"/>
+
+        <!-- 3 concentric circles inner zone -->
+        <circle cx="350" cy="350" r="118" stroke-width="0.8"/>
+        <circle cx="350" cy="350" r="95" stroke-width="0.6"/>
+        <circle cx="350" cy="350" r="72" stroke-width="0.8"/>
+
+        <!-- Shatkona (Star of David / upward + downward triangles) -->
+        <!-- Upward triangle -->
+        <polygon points="350,170 510,460 190,460" stroke-width="1.1"/>
+        <!-- Downward triangle -->
+        <polygon points="350,530 190,240 510,240" stroke-width="1.1"/>
+
+        <!-- Inner smaller triangles -->
+        <polygon points="350,240 445,400 255,400" stroke-width="0.7"/>
+        <polygon points="350,460 255,300 445,300" stroke-width="0.7"/>
+
+        <!-- Innermost triangle pair -->
+        <polygon points="350,288 408,388 292,388" stroke-width="0.6"/>
+        <polygon points="350,412 292,312 408,312" stroke-width="0.6"/>
+
+        <!-- 16 lotus petal lines -->
+        <g stroke-width="0.5" opacity="0.7">
+          <line x1="350" y1="135" x2="350" y2="215"/>
+          <line x1="350" y1="485" x2="350" y2="565"/>
+          <line x1="135" y1="350" x2="215" y2="350"/>
+          <line x1="485" y1="350" x2="565" y2="350"/>
+          <line x1="191" y1="191" x2="248" y2="248"/>
+          <line x1="509" y1="509" x2="452" y2="452"/>
+          <line x1="509" y1="191" x2="452" y2="248"/>
+          <line x1="191" y1="509" x2="248" y2="452"/>
+          <!-- 8 more at 22.5deg offset positions -->
+          <line x1="247" y1="148" x2="278" y2="215"/>
+          <line x1="453" y1="148" x2="422" y2="215"/>
+          <line x1="148" y1="453" x2="215" y2="422"/>
+          <line x1="148" y1="247" x2="215" y2="278"/>
+          <line x1="552" y1="247" x2="485" y2="278"/>
+          <line x1="552" y1="453" x2="485" y2="422"/>
+          <line x1="247" y1="552" x2="278" y2="485"/>
+          <line x1="453" y1="552" x2="422" y2="485"/>
+        </g>
+
+        <!-- Central bindu (point) -->
+        <circle cx="350" cy="350" r="4" fill="#00A878" stroke="none"/>
+        <circle cx="350" cy="350" r="10" stroke-width="1"/>
+        <circle cx="350" cy="350" r="22" stroke-width="0.7"/>
+      </g>
+    </svg>
+  </div>
+
+  <!-- Peacock Feather SVG — right side -->
+  <svg class="pf-bg" viewBox="0 0 380 580" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <radialGradient id="eye" cx="50%" cy="50%" r="50%">
+        <stop offset="0%"  stop-color="#C9A84C" stop-opacity="0.9"/>
+        <stop offset="35%" stop-color="#0D6E9A" stop-opacity="0.8"/>
+        <stop offset="70%" stop-color="#1A7050" stop-opacity="0.6"/>
+        <stop offset="100%" stop-color="#0A2E1F" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <line x1="190" y1="578" x2="190" y2="60" stroke="#1A7050" stroke-width="2.5"/>
+    <g stroke="#1A7050" stroke-width="1" opacity="0.6">
+      <line x1="190" y1="400" x2="100" y2="280"/><line x1="190" y1="400" x2="280" y2="280"/>
+      <line x1="190" y1="360" x2="80" y2="240"/><line x1="190" y1="360" x2="300" y2="240"/>
+      <line x1="190" y1="320" x2="90" y2="200"/><line x1="190" y1="320" x2="290" y2="200"/>
+      <line x1="190" y1="280" x2="110" y2="170"/><line x1="190" y1="280" x2="270" y2="170"/>
+    </g>
+    <ellipse cx="190" cy="130" rx="120" ry="80" fill="none" stroke="#1A7050" stroke-width="1.5" opacity="0.7"/>
+    <ellipse cx="190" cy="130" rx="85" ry="57" fill="none" stroke="#0C6E9A" stroke-width="1.5" opacity="0.7"/>
+    <ellipse cx="190" cy="130" rx="52" ry="35" fill="none" stroke="#00A878" stroke-width="2" opacity="0.8"/>
+    <ellipse cx="190" cy="130" rx="26" ry="17" fill="url(#eye)" opacity="0.9"/>
+    <ellipse cx="190" cy="130" rx="10" ry="7" fill="#C9A84C" opacity="0.9"/>
+    <line x1="170" y1="578" x2="70" y2="180" stroke="#1A7050" stroke-width="1.5" opacity="0.5"/>
+    <ellipse cx="80" cy="195" rx="68" ry="45" fill="none" stroke="#1A7050" stroke-width="1" opacity="0.4" transform="rotate(-22 80 195)"/>
+    <ellipse cx="80" cy="195" rx="28" ry="18" fill="none" stroke="#0C6E9A" stroke-width="1" opacity="0.4" transform="rotate(-22 80 195)"/>
+    <ellipse cx="80" cy="195" rx="10" ry="7" fill="#0D6E9A" opacity="0.25" transform="rotate(-22 80 195)"/>
+    <line x1="210" y1="578" x2="310" y2="180" stroke="#1A7050" stroke-width="1.5" opacity="0.5"/>
+    <ellipse cx="300" cy="195" rx="68" ry="45" fill="none" stroke="#1A7050" stroke-width="1" opacity="0.4" transform="rotate(22 300 195)"/>
+    <ellipse cx="300" cy="195" rx="28" ry="18" fill="none" stroke="#0C6E9A" stroke-width="1" opacity="0.4" transform="rotate(22 300 195)"/>
+    <ellipse cx="300" cy="195" rx="10" ry="7" fill="#0D6E9A" opacity="0.25" transform="rotate(22 300 195)"/>
+  </svg>
+
+  <div class="hero-inner">
+    <div class="hero-badge">✦ &nbsp; Part of ISKCON · International Society for Krishna Consciousness &nbsp; ✦</div>
+    <h1 class="hero-title">Madhurya<br><em>Dhaam</em></h1>
+    <div class="hero-deva">माधुर्य धाम</div>
+    <p class="hero-loc">📍 Sector E-2, Vasant Kunj, New Delhi – 110070</p>
+    <p class="hero-mantra">
+      Hare Krishna Hare Krishna Krishna Krishna Hare Hare<br>
+      Hare Rama Hare Rama Rama Rama Hare Hare
+    </p>
+    <div class="hero-btns">
+      <a href="#programmes" class="btn-gold">Daily Programmes</a>
+      <a href="#donate" class="btn-ghost">Serve &amp; Donate</a>
+    </div>
+
+    <!-- ③ COUNTDOWN TIMER -->
+    <div class="countdown-wrap">
+      <div class="cd-label">Janmashtami 2026 — Sri Krishna's Appearance Day</div>
+      <div class="cd-units">
+        <div class="cd-unit"><div class="cd-num" id="cd-d">--</div><div class="cd-name">Days</div></div>
+        <div class="cd-sep">:</div>
+        <div class="cd-unit"><div class="cd-num" id="cd-h">--</div><div class="cd-name">Hours</div></div>
+        <div class="cd-sep">:</div>
+        <div class="cd-unit"><div class="cd-num" id="cd-m">--</div><div class="cd-name">Minutes</div></div>
+        <div class="cd-sep">:</div>
+        <div class="cd-unit"><div class="cd-num" id="cd-s">--</div><div class="cd-name">Seconds</div></div>
+      </div>
+      <div class="cd-event" id="cd-event">Until the grand celebration begins</div>
+    </div>
+  </div>
+
+  <!-- Flowing mantra strip -->
+  <div class="flow-strip">
+    <div class="flow-track">
+      <span>Hare Krishna</span><span>·</span><span>Hare Rama</span><span>·</span>
+      <span>Hare Krishna</span><span>·</span><span>Hare Rama</span><span>·</span>
+      <span>Hare Krishna</span><span>·</span><span>Hare Rama</span><span>·</span>
+      <span>Hare Krishna</span><span>·</span><span>Hare Rama</span><span>·</span>
+      <span>Hare Krishna</span><span>·</span><span>Hare Rama</span><span>·</span>
+      <span>Hare Krishna</span><span>·</span><span>Hare Rama</span><span>·</span>
+      <span>Hare Krishna</span><span>·</span><span>Hare Rama</span><span>·</span>
+      <span>Hare Krishna</span><span>·</span><span>Hare Rama</span><span>·</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ DAILY PROGRAMMES ═══ -->
+<div class="sec-wrap" id="programmes">
+  <section>
+    <p class="sec-eyebrow">Each &amp; Every Day</p>
+    <h2 class="sec-title">Daily <em>Programmes</em></h2>
+    <div class="sec-rule"></div>
+    <div class="prog-grid">
+      <div class="prog-card reveal"><div class="prog-time">4:30 AM</div><div class="prog-name">Mangala Aarti</div><div class="prog-desc">The auspicious early-morning ceremony greeting the Deities with lamps, flowers and devotional chanting.</div></div>
+      <div class="prog-card reveal"><div class="prog-time">5:10 AM</div><div class="prog-name">Tulasi Puja</div><div class="prog-desc">Circumambulation and worship of the sacred Tulasi plant, most beloved of Sri Krishna.</div></div>
+      <div class="prog-card reveal"><div class="prog-time">5:20 AM</div><div class="prog-name">Japa Meditation</div><div class="prog-desc">Silent chanting of the Hare Krishna Mahamantra on beads. Open to all devotees and visitors.</div></div>
+      <div class="prog-card reveal"><div class="prog-time">7:15 AM</div><div class="prog-name">Guru Puja &amp; Bhagavatam</div><div class="prog-desc">Morning worship of Srila Prabhupada followed by Srimad Bhagavatam class and discussion.</div></div>
+      <div class="prog-card reveal"><div class="prog-time">12:30 PM</div><div class="prog-name">Raj Bhoga Aarti</div><div class="prog-desc">Grand midday offering to Sri Sri Radha-Krishna with full ceremony and kirtan.</div></div>
+      <div class="prog-card reveal"><div class="prog-time">7:00 PM</div><div class="prog-name">Sandhya Aarti &amp; Bhajan</div><div class="prog-desc">Evening aarti, Gaura aarti, bhajan and discourse. Open to all. Sanctified prasadam served after.</div></div>
+    </div>
+  </section>
+</div>
+
+<div class="ornament">✦ &nbsp; श्री राधा माधव &nbsp; ✦</div>
+
+<!-- ═══ SCHEDULE ═══ -->
+<div class="sec-wrap alt" id="schedule">
+  <section>
+    <p class="sec-eyebrow">Plan Your Visit</p>
+    <h2 class="sec-title">Weekly <em>Schedule</em></h2>
+    <div class="sec-rule"></div>
+    <div class="tabs">
+      <div class="tab on" onclick="showTab('weekly', this)">Weekly</div>
+      <div class="tab" onclick="showTab('festivals', this)">Festivals &amp; Ekadashi</div>
+      <div class="tab" onclick="showTab('classes', this)">Study Courses</div>
+    </div>
+    <table class="sched" id="weekly">
+      <thead><tr><th>Day</th><th>Programme</th><th>Time</th><th>Type</th></tr></thead>
+      <tbody>
+        <tr><td>Monday</td><td>Bhagavad Gita Study Circle</td><td>7:30 PM</td><td><span class="pill pill-t">Class</span></td></tr>
+        <tr><td>Tuesday</td><td>Kirtan Mela — Open to All</td><td>7:00 PM</td><td><span class="pill pill-g">Kirtan</span></td></tr>
+        <tr><td>Wednesday</td><td>Srimad Bhagavatam Discourse</td><td>7:30 PM</td><td><span class="pill pill-t">Class</span></td></tr>
+        <tr><td>Thursday</td><td>Love Feast — Free Prasadam</td><td>7:00 PM</td><td><span class="pill pill-g">Prasadam</span></td></tr>
+        <tr><td>Friday</td><td>Youth Forum &amp; Devotional Discussion</td><td>6:30 PM</td><td><span class="pill pill-s">Youth</span></td></tr>
+        <tr><td>Saturday</td><td>Harinam Sankirtan (Street Chanting)</td><td>4:00 PM</td><td><span class="pill pill-g">Kirtan</span></td></tr>
+        <tr><td>Sunday</td><td>Sunday Love Feast — Grand Kirtan &amp; Feast</td><td>5:00 PM</td><td><span class="pill pill-g">Grand Feast</span></td></tr>
+      </tbody>
+    </table>
+    <table class="sched" id="festivals" style="display:none">
+      <thead><tr><th>Occasion</th><th>Festival</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td>Twice monthly</td><td>Ekadashi Fasting</td><td>As per Vaishnava calendar</td></tr>
+        <tr><td>Annual</td><td>Janmashtami — Sri Krishna's Appearance</td><td>All-night celebration, 108-lamp aarti</td></tr>
+        <tr><td>Annual</td><td>Gaura Purnima</td><td>Appearance of Sri Chaitanya Mahaprabhu</td></tr>
+        <tr><td>Annual</td><td>Radhashtami</td><td>Appearance of Srimati Radharani — special abhishek</td></tr>
+        <tr><td>Annual</td><td>Govardhan Puja</td><td>Annakut offering and special kirtan</td></tr>
+        <tr><td>Annual</td><td>Nityananda Trayodashi</td><td>Appearance of Lord Nityananda</td></tr>
+      </tbody>
+    </table>
+    <table class="sched" id="classes" style="display:none">
+      <thead><tr><th>Course</th><th>Day</th><th>Duration</th></tr></thead>
+      <tbody>
+        <tr><td>Bhakti Shastri — Scripture Study</td><td>Sundays</td><td>3 months</td></tr>
+        <tr><td>Foundations of Krishna Consciousness</td><td>Wednesdays</td><td>6 weeks</td></tr>
+        <tr><td>Cooking for Krishna (Prasadam)</td><td>Saturdays</td><td>Monthly workshop</td></tr>
+        <tr><td>Deity Worship Training (Archana)</td><td>By appointment</td><td>Ongoing</td></tr>
+        <tr><td>Bhagavad Gita As It Is — Intro</td><td>Mondays</td><td>8 weeks</td></tr>
+      </tbody>
+    </table>
+  </section>
+</div>
+
+<!-- ═══ ANNOUNCEMENTS ═══ -->
+<div class="sec-wrap" id="announcements">
+  <section>
+    <p class="sec-eyebrow">Latest News</p>
+    <h2 class="sec-title">Announce<em>ments</em></h2>
+    <div class="sec-rule"></div>
+    <div class="ann-grid">
+      <div class="ann-card reveal"><div class="ann-tag">🌸 Upcoming Festival</div><div class="ann-title">Janmashtami Grand Celebrations</div><div class="ann-body">Join us for an all-night celebration of Sri Krishna's divine appearance. Special decorations, 108-lamp Maha Aarti and mahaprasadam for all. Register your seva now.</div></div>
+      <div class="ann-card reveal"><div class="ann-tag">🎓 New Programme</div><div class="ann-title">Bhakti Yoga Introductory Course</div><div class="ann-body">Beginning the first Sunday of each month — a six-week journey into the philosophy, practice and joy of Bhakti Yoga. All are welcome, no prior experience needed.</div></div>
+      <div class="ann-card reveal"><div class="ann-tag">🍽️ Community Service</div><div class="ann-title">Annadaan — Free Prasadam Distribution</div><div class="ann-body">Every Thursday evening we distribute free sanctified food to all. Come, eat and receive blessings. Volunteers are warmly welcome to join the service.</div></div>
+      <div class="ann-card reveal"><div class="ann-tag">📚 Study Group</div><div class="ann-title">Bhagavad Gita Book Club — New Batch</div><div class="ann-body">A new batch of our weekly Bhagavad Gita As It Is study circle begins Monday. Contact us to register. A complimentary copy for first-time participants.</div></div>
+      <div class="ann-card reveal"><div class="ann-tag">🎵 Music Seva</div><div class="ann-title">Kirtan Night — Every Tuesday</div><div class="ann-body">An evening of ecstatic kirtan with mridanga, kartals and harmonium. All are invited. No experience needed — just bring your heart and your voice.</div></div>
+      <div class="ann-card reveal"><div class="ann-tag">🏛️ Renovation</div><div class="ann-title">Temple Beautification Fund</div><div class="ann-body">We are beautifying the Deity altar with new marble flooring and intricate hand carvings. Your contribution, however small, earns eternal blessings.</div></div>
+    </div>
+  </section>
+</div>
+
+<div class="ornament">🪷 &nbsp; Hare Krishna · Hare Rama &nbsp; 🪷</div>
+
+<!-- ═══ MEDIA REPOSITORY ═══ -->
+<div class="sec-wrap alt" id="media">
+  <section>
+    <p class="sec-eyebrow">Gallery &amp; Archive</p>
+    <h2 class="sec-title">Media <em>Repository</em></h2>
+    <div class="sec-rule"></div>
+    <div class="media-grid">
+      <div class="m-card feat reveal"><div class="m-icon">🎬</div><div class="m-label">Video Gallery</div><div class="m-sub">Festivals, Kirtans &amp; Special Programmes<br>from Madhurya Dhaam</div></div>
+      <div class="m-card reveal"><div class="m-icon">📸</div><div class="m-label">Photo Archive</div></div>
+      <div class="m-card reveal"><div class="m-icon">🎵</div><div class="m-label">Bhajan Audio</div></div>
+      <div class="m-card reveal"><div class="m-icon">📖</div><div class="m-label">Books &amp; PDFs</div></div>
+      <div class="m-card reveal"><div class="m-icon">🎙️</div><div class="m-label">Lectures &amp; Classes</div></div>
+    </div>
+    <div style="text-align:center; margin-top:36px;">
+      <a href="#" class="btn-ghost">View Full Repository →</a>
+    </div>
+  </section>
+</div>
+
+<!-- ═══ PARTICIPATE & DONATE ═══ -->
+<div class="sec-wrap" id="donate">
+  <section>
+    <p class="sec-eyebrow">Join the Mission</p>
+    <h2 class="sec-title">Participate <em>&amp;</em> Donate</h2>
+    <div class="sec-rule"></div>
+    <div class="donate-wrap">
+      <div>
+        <p class="d-quote">"Whatever you do, whatever you eat, whatever you offer or give away, and whatever austerities you perform — do that as an offering to Me."</p>
+        <p class="d-ref">— Bhagavad Gita 9.27</p>
+        <div class="d-ways">
+          <div class="d-way reveal"><div class="d-icon">🪔</div><div><div class="d-way-title">Sponsor an Aarti</div><div class="d-way-desc">Offer lamps, flowers and incense in your name or a loved one's</div></div></div>
+          <div class="d-way reveal"><div class="d-icon">🍽️</div><div><div class="d-way-title">Annadaan — Food Offering</div><div class="d-way-desc">Sponsor sanctified prasadam distribution for the community</div></div></div>
+          <div class="d-way reveal"><div class="d-icon">📿</div><div><div class="d-way-title">Donate Sacred Books</div><div class="d-way-desc">Sponsor Srila Prabhupada's books for distribution</div></div></div>
+          <div class="d-way reveal"><div class="d-icon">🏛️</div><div><div class="d-way-title">Temple Construction Fund</div><div class="d-way-desc">Brick by brick, build a house where Krishna can live</div></div></div>
+          <div class="d-way reveal"><div class="d-icon">🙏</div><div><div class="d-way-title">Volunteer Seva</div><div class="d-way-desc">Offer your time, talent and energy in Krishna's service</div></div></div>
+        </div>
+      </div>
+      <div class="contact-form reveal">
+        <div class="cf-title">Connect with Us</div>
+        <div class="fg"><label>Your Name</label><input type="text" placeholder="Full name"></div>
+        <div class="fg"><label>Email / Phone</label><input type="text" placeholder="Email or WhatsApp number"></div>
+        <div class="fg">
+          <label>I would like to</label>
+          <select>
+            <option>Volunteer &amp; Serve</option>
+            <option>Make a Donation</option>
+            <option>Visit the Centre</option>
+            <option>Join a Programme</option>
+            <option>Learn More</option>
+          </select>
+        </div>
+        <div class="fg"><label>Message (Optional)</label><textarea rows="3" placeholder="Your message..."></textarea></div>
+        <button class="btn-gold" style="width:100%; margin-top:6px;" onclick="alert('Jai Sri Krishna! 🙏 We will be in touch soon.')">Send — Jai Sri Krishna 🙏</button>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <div class="ft-inner">
+    <div class="ft-grid">
+      <div class="ft-brand">
+        <div class="logo-name" style="font-family:'Cinzel',serif; font-size:26px; color:var(--gold);">Madhurya Dhaam</div>
+        <div class="logo-sub" style="font-size:10px; letter-spacing:4px; color:var(--teal); text-transform:uppercase; margin-top:4px;">An ISKCON Centre · Vasant Kunj, New Delhi</div>
+        <p>Experience the sweetness (Mādhurya) of devotion to Sri Sri Radha-Krishna. Every soul is a beloved child of God. All are welcome here.</p>
+        <p style="margin-top:10px;">📍 Sector E-2, Vasant Kunj, New Delhi – 110070<br>🕐 Open daily 4:30 AM – 9:00 PM</p>
+        <div class="socials">
+          <a href="#" class="s-link" aria-label="Facebook" title="Facebook">f</a>
+          <a href="#" class="s-link" aria-label="Instagram" title="Instagram">&#128247;</a>
+          <a href="#" class="s-link" aria-label="YouTube" title="YouTube">&#9654;</a>
+          <a href="#" class="s-link" aria-label="WhatsApp" title="WhatsApp">&#128172;</a>
+          <a href="#" class="s-link" aria-label="Telegram" title="Telegram">&#9992;</a>
+          <a href="#" class="s-link" aria-label="X / Twitter" title="X">&#120143;</a>
+        </div>
+      </div>
+      <div class="ft-col">
+        <h4>Quick Links</h4>
+        <a href="#programmes">Daily Programmes</a>
+        <a href="#schedule">Weekly Schedule</a>
+        <a href="#announcements">Announcements</a>
+        <a href="#media">Media Repository</a>
+        <a href="#donate">Donate &amp; Serve</a>
+      </div>
+      <div class="ft-col">
+        <h4>About ISKCON</h4>
+        <a href="#">About ISKCON</a>
+        <a href="#">Srila Prabhupada</a>
+        <a href="#">Bhagavad Gita</a>
+        <a href="#">Srimad Bhagavatam</a>
+        <a href="#">Vaishnava Calendar</a>
+      </div>
+      <div class="ft-col">
+        <h4>Contact</h4>
+        <a href="tel:+919876543210">📞 +91 98765 43210</a>
+        <a href="mailto:info@madhuryadhaam.org">✉ info@madhuryadhaam.org</a>
+        <a href="#">🗺 Get Directions</a>
+        <a href="#">🧾 Donation Receipts</a>
+        <a href="#">📋 Privacy Policy</a>
+      </div>
+    </div>
+    <div class="ft-bottom">
+      <p>© 2026 Madhurya Dhaam · ISKCON Vasant Kunj, New Delhi. All rights reserved.</p>
+      <div class="ft-mantra">Hare Krishna &nbsp;·&nbsp; Hare Rama</div>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══ MUSIC PLAYER (bottom-right) ═══ -->
+<div class="music-wrap">
+  <div class="music-info">
+    <div class="m-track">Radha Madhav</div>
+    <div class="m-artist">Madhurya Dhaam Kirtan</div>
+  </div>
+  <button class="music-btn" id="mBtn" onclick="toggleMusic()" title="Play Radha Madhav Kirtan" aria-label="Play background music">🎵</button>
+</div>
+<audio id="bgAudio" loop>
+  <source src="assets/audio/Radha_Madhav_01.mp3" type="audio/mpeg">
+</audio>
+
+<!-- ═══ WHATSAPP BUTTON (bottom-left) ═══ -->
+<a href="https://wa.me/919876543210" class="wa-btn" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 32 32" fill="white" xmlns="http://www.w3.org/2000/svg">
+    <path d="M16 2C8.268 2 2 8.268 2 16c0 2.463.67 4.772 1.84 6.757L2 30l7.455-1.812A13.94 13.94 0 0016 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm0 25.5a11.44 11.44 0 01-5.835-1.594l-.418-.247-4.425 1.075 1.107-4.306-.273-.44A11.44 11.44 0 014.5 16C4.5 9.649 9.649 4.5 16 4.5S27.5 9.649 27.5 16 22.351 27.5 16 27.5zm6.27-8.592c-.344-.172-2.036-1.004-2.35-1.118-.315-.115-.545-.172-.775.172-.229.344-.887 1.118-1.087 1.348-.201.229-.4.258-.745.086-.344-.172-1.453-.536-2.767-1.708-1.023-.913-1.713-2.04-1.913-2.384-.2-.344-.021-.53.15-.701.155-.155.344-.4.516-.6.172-.2.229-.344.344-.573.114-.229.057-.43-.029-.601-.086-.172-.775-1.868-1.061-2.558-.28-.671-.563-.58-.775-.59l-.66-.012c-.229 0-.6.086-.915.43-.315.344-1.202 1.175-1.202 2.865s1.23 3.323 1.401 3.552c.172.229 2.42 3.696 5.864 5.183.82.354 1.46.566 1.96.724.824.263 1.574.226 2.167.137.66-.099 2.036-.833 2.322-1.636.286-.802.286-1.49.2-1.636-.085-.143-.314-.229-.659-.401z"/>
+  </svg>
+</a>
+<div class="wa-tooltip">Chat on WhatsApp</div>
+
+<script>
+  /* ① PROGRESS BAR */
+  const pbar = document.getElementById('progress-bar');
+  window.addEventListener('scroll', () => {
+    const h = document.documentElement;
+    const pct = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100;
+    pbar.style.width = pct + '%';
+  }, { passive: true });
+
+  /* STICKY HEADER */
+  const hdr = document.getElementById('hdr');
+  window.addEventListener('scroll', () => {
+    hdr.classList.toggle('scrolled', window.scrollY > 36);
+  }, { passive: true });
+
+  /* SCHEDULE TABS */
+  function showTab(id, el) {
+    ['weekly','festivals','classes'].forEach(t => {
+      document.getElementById(t).style.display = t === id ? 'table' : 'none';
+    });
+    document.querySelectorAll('.tab').forEach(t => t.classList.remove('on'));
+    el.classList.add('on');
+  }
+
+  /* MOBILE NAV */
+  function toggleNav() {
+    const nav = document.getElementById('nav');
+    const open = nav.style.display === 'flex';
+    Object.assign(nav.style, open ? {display:'none'} : {
+      display:'flex', flexDirection:'column',
+      position:'fixed', top:'70px', left:'0', right:'0',
+      background:'rgba(9,41,30,0.97)', backdropFilter:'blur(24px)',
+      padding:'24px 32px', gap:'18px',
+      borderBottom:'1px solid rgba(0,168,120,0.2)', zIndex:'99'
+    });
+  }
+
+  /* MUSIC */
+  const audio  = document.getElementById('bgAudio');
+  const mBtn   = document.getElementById('mBtn');
+  let playing  = false;
+  audio.muted  = true;
+  function toggleMusic() {
+    if (!playing) {
+      audio.muted = false;
+      audio.play().catch(() => {});
+      mBtn.textContent = '⏸';
+      playing = true;
+    } else {
+      audio.pause();
+      mBtn.textContent = '🎵';
+      playing = false;
+    }
+  }
+
+  /* ③ JANMASHTAMI COUNTDOWN */
+  /* Janmashtami 2026 — approximate date: August 15, 2026 (update when exact date confirmed) */
+  const janmashtami = new Date('2026-08-15T00:00:00+05:30');
+  function updateCountdown() {
+    const now  = new Date();
+    const diff = janmashtami - now;
+    if (diff <= 0) {
+      document.getElementById('cd-event').textContent = '🌟 Jai Sri Krishna! The celebration is here!';
+      ['cd-d','cd-h','cd-m','cd-s'].forEach((id, i) => document.getElementById(id).textContent = '0');
+      return;
+    }
+    const d = Math.floor(diff / 86400000);
+    const h = Math.floor((diff % 86400000) / 3600000);
+    const m = Math.floor((diff % 3600000) / 60000);
+    const s = Math.floor((diff % 60000) / 1000);
+    document.getElementById('cd-d').textContent = String(d).padStart(2,'0');
+    document.getElementById('cd-h').textContent = String(h).padStart(2,'0');
+    document.getElementById('cd-m').textContent = String(m).padStart(2,'0');
+    document.getElementById('cd-s').textContent = String(s).padStart(2,'0');
+  }
+  updateCountdown();
+  setInterval(updateCountdown, 1000);
+
+  /* ④ SCROLL REVEAL (Intersection Observer) */
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        // Stagger siblings
+        const siblings = Array.from(e.target.parentElement.querySelectorAll('.reveal'));
+        const idx = siblings.indexOf(e.target);
+        setTimeout(() => e.target.classList.add('visible'), idx * 90);
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  /* ⑤ ANNOUNCEMENT MODAL — show once per session */
+  function closeModal() {
+    document.getElementById('modal-overlay').classList.add('hidden');
+    sessionStorage.setItem('md-modal-shown', '1');
+  }
+  // Show after 1.8s if not already seen this session
+  if (!sessionStorage.getItem('md-modal-shown')) {
+    setTimeout(() => {
+      document.getElementById('modal-overlay').classList.remove('hidden');
+    }, 1800);
+  } else {
+    document.getElementById('modal-overlay').classList.add('hidden');
+  }
+</script>
+</body>
+</html>
